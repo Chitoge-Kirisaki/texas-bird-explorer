@@ -1,0 +1,9 @@
+.git
+.gitignore
+__pycache__/
+.DS_Store/
+venv/
+.claude/
+agent_outputs/
+vis_agent_old.py
+.env

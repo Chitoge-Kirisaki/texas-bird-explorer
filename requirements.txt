@@ -1,0 +1,8 @@
+streamlit>=1.50
+pandas
+pyarrow
+gcsfs
+altair>=5
+openai
+pydantic
+logfire
