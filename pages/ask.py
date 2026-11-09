@@ -65,6 +65,22 @@ with st.container(border=True):
     )
     st.caption("Questions about other states, other years, or topics outside these datasets will be declined.")
 
+# The chat box is pinned to the bottom of the window, so point to it and give it a bold border.
+st.info("👇 **Type your question in the box at the bottom of the page** and press Enter.")
+st.markdown(
+    """
+    <style>
+    [data-testid="stChatInput"] {
+        border: 2px solid #2F6F4E;
+        border-radius: 0.75rem;
+        background-color: #FFFFFF;
+        box-shadow: 0 2px 10px rgba(47, 111, 78, 0.25);
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 user_question = st.chat_input("Explored the visualizations and still have questions? Ask them here, one question at a time.")
 
 if user_question:
